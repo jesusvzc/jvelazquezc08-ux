@@ -1,6 +1,9 @@
 
 <div align="center">
+<!-- Banner animado estilo terminal -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF41&center=true&vCenter=true&width=750&lines=%C2%A1Hola!+Soy+Jes%C3%BAs+%F0%9F%91%8B;Estudiante+de+1.%C2%BA+de+ASIR+%F0%9F%96%A5%EF%B8%8F;Apasionado+por+la+Ciberseguridad+y+Sistemas+%F0%9F%9B%A1%EF%B8%8F;root%40jesus%3A~%23+chmod+%2Bx+futuro_sysadmin.sh" alt="Typing SVG" />
 
+<br/>
 ### 🛡️Estudiante de ASIR | Ciberseguridad & Sistemas | Apasionado por la tecnología 🛡️
 
 ¡Bienvenido/a a mi perfil de GitHub! 👋  
