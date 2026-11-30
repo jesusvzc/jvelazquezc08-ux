@@ -1,6 +1,6 @@
 
 
-### Estudiante de ASIR | Ciberseguridad & Sistemas | Apasionado por la tecnología 🛡️
+### 🛡️Estudiante de ASIR | Ciberseguridad & Sistemas | Apasionado por la tecnología 🛡️
 
 ¡Bienvenido/a a mi perfil de GitHub! 👋  
 Soy **Jesús**, tengo **18 años** y soy un apasionado del mundo de la informática, las redes y la seguridad informática. Me gusta entender cómo funcionan los sistemas por dentro, experimentar en laboratorios virtuales y desarrollar scripts y prácticas que me permitan mejorar mis habilidades técnicas cada día.
@@ -57,8 +57,8 @@ Aquí iré publicando los scripts, laboratorios y apuntes que desarrolle durante
 #### 🤝 Conectemos
 Si compartes intereses relacionados con la informática, las redes o la ciberseguridad, ¡estaré encantado de conectar y aprender juntos!
 * **GitHub:** [@jvelazquezc08-ux](https://github.com/jvelazquezc08-ux)
-* **Email:** [Tu correo electrónico]
-* **LinkedIn:** [Tu perfil de LinkedIn]
+
+
 
 ---
 
