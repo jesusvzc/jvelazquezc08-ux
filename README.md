@@ -8,8 +8,8 @@
 
 <!-- Contador de visitas y ubicación -->
 <img src="https://komarev.com/ghpvc/?username=jvelazquezc08-ux&label=Visitas+al+perfil&color=00b894&style=for-the-badge" alt="Visitas" />
-<img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Espa%C3%B1a-red?style=for-the-badge" alt="España" />
-<img src="https://img.shields.io/badge/Edad-18_a%C3%B1os-blue?style=for-the-badge" alt="Edad" />
+<img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Espa%C3%B1a-red?style=for-the-badge" alt="Herramientas y Proyectos" />
+<img src="https://img.shields.io/badge/Edad-18_a%C3%B1os-blue?style=for-the-badge" alt="misión" />
 
 </div>
 
