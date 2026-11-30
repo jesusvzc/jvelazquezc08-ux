@@ -54,7 +54,7 @@ Aquí iré publicando los scripts, laboratorios y apuntes que desarrolle durante
 | :--- | :--- | :--- |
 | **Scripts en Bash / PowerShell** | Automatización de tareas básicas en Linux y Windows | 🟡 En desarrollo |
 | **Laboratorios de Redes** | Topologías, direccionamiento IP y configuración en Packet Tracer | 🟡 En desarrollo |
-| **Apuntes de 1.º ASIR** | Guías y comandos útiles de sistemas y seguridad | ⚪ Pendiente |
+| **Apuntes de 1.º ASIR** | Guías y comandos útiles de sistemas y seguridad | 🟡 En desarollo |
 
 ---
 
