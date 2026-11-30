@@ -31,19 +31,19 @@ Soy **Jesús**, tengo **18 años** y soy un apasionado del mundo de la informát
 ---
 
 #### 🛠️ Tecnologías y herramientas
-* **Sistemas y Virtualización:** Linux (Ubuntu/Debian), Windows Server, VirtualBox, VMware.
-* **Scripting y Lenguajes:** Bash, PowerShell, HTML/CSS, SQL.
-* **Herramientas:** Git, GitHub, Visual Studio Code, Cisco Packet Tracer.
-* **Áreas de interés:** Ciberseguridad, Administración de Sistemas, Redes Informáticas, Cloud y Automatización.
+**Sistemas y Virtualización:** Linux (Ubuntu/Debian), Windows Server, VirtualBox, VMware.
+**Scripting y Lenguajes:** Bash, PowerShell, HTML/CSS, SQL.
+**Herramientas:** Git, GitHub, Visual Studio Code, Cisco Packet Tracer.
+**Áreas de interés:** Ciberseguridad, Administración de Sistemas, Redes Informáticas, Cloud y Automatización.
 
 ---
 
 #### 🎯 Mis objetivos
-* Completar mi formación de Grado Superior en ASIR con éxito.
-* Crear mis propios scripts de automatización y herramientas de seguridad.
-* Documentar mis prácticas de laboratorio y apuntes técnicos en este perfil.
-* Empezar a practicar en plataformas de ciberseguridad (como TryHackMe o Hack The Box).
-* Prepararme para mi futuro profesional como SysAdmin o especialista en ciberseguridad.
+Completar mi formación de Grado Superior en ASIR con éxito.
+Crear mis propios scripts de automatización y herramientas de seguridad.
+Documentar mis prácticas de laboratorio y apuntes técnicos en este perfil.
+Empezar a practicar en plataformas de ciberseguridad (como TryHackMe o Hack The Box).
+Prepararme para mi futuro profesional como SysAdmin o especialista en ciberseguridad.
 
 ---
 
@@ -60,7 +60,7 @@ Aquí iré publicando los scripts, laboratorios y apuntes que desarrolle durante
 
 #### 🤝 Conectemos
 Si compartes intereses relacionados con la informática, las redes o la ciberseguridad, ¡estaré encantado de conectar y aprender juntos!
-* **GitHub:** [@jvelazquezc08-ux](https://github.com/jvelazquezc08-ux)
+**GitHub:** [@jvelazquezc08-ux](https://github.com/jvelazquezc08-ux)
 
 
 ---
@@ -71,8 +71,6 @@ Si compartes intereses relacionados con la informática, las redes o la ciberseg
 ¡Gracias por visitar mi perfil! Nos vemos por GitHub. 🚀
 
 ### 👨‍💻 Curiosidad
-
-¡Bienvenido/a a mi perfil! Soy **Jesús**, tengo **18 años** y actualmente estoy cursando el primer año de **ASIR (Administración de Sistemas Informáticos en Red)**. 
 
 Me apasiona entender cómo funcionan los sistemas y las redes por dentro, montar entornos en laboratorios virtuales y aprender cómo proteger las infraestructuras frente a vulnerabilidades.
 
