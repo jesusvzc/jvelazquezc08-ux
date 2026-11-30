@@ -1,5 +1,4 @@
 
-
 <div align="center">
 
 <!-- Banner animado estilo terminal -->
