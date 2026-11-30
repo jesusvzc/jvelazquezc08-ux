@@ -1,7 +1,7 @@
 
 <div align="center">
 
-### Estudiante de ASIR | Ciberseguridad & Sistemas | Apasionado por la tecnología 🛡️
+### 🛡️Estudiante de ASIR | Ciberseguridad & Sistemas | Apasionado por la tecnología 🛡️
 
 ¡Bienvenido/a a mi perfil de GitHub! 👋  
 Soy **Jesús**, tengo **18 años** y soy un apasionado del mundo de la informática, las redes y la seguridad informática. Me gusta entender cómo funcionan los sistemas por dentro, experimentar en laboratorios virtuales y desarrollar scripts y prácticas que me permitan mejorar mis habilidades técnicas cada día.
@@ -9,21 +9,21 @@ Soy **Jesús**, tengo **18 años** y soy un apasionado del mundo de la informát
 ---
 
 #### 👨‍💻 Sobre mí
-* 🎓 Actualmente estoy cursando el primer año de **ASIR (Administración de Sistemas Informáticos en Red)**.
-* 🔐 Especialmente interesado en el ámbito de la **ciberseguridad**, el hacking ético y la protección de infraestructuras.
-* 🛠️ Trabajando para construir una base sólida en administración de sistemas, redes y automatización.
-* 🚀 Me gusta aprender de forma práctica y enfrentarme a nuevos retos técnicos.
-* 🎯 Mi objetivo es seguir creciendo profesionalmente en el sector IT y especializarme en seguridad informática.
+🎓 Actualmente estoy cursando el primer año de **ASIR (Administración de Sistemas Informáticos en Red)**.
+🔐 Especialmente interesado en el ámbito de la **ciberseguridad**, el hacking ético y la protección de infraestructuras.
+🛠️ Trabajando para construir una base sólida en administración de sistemas, redes y automatización.
+🚀 Me gusta aprender de forma práctica y enfrentarme a nuevos retos técnicos.
+🎯 Mi objetivo es seguir creciendo profesionalmente en el sector IT y especializarme en seguridad informática.
 
 ---
 
 #### 📚 Actualmente estoy aprendiendo
-* 🛡️ Fundamentos de ciberseguridad y seguridad en redes.
-* 🐧 Administración de sistemas operativos (**Linux** y **Windows Server**).
-* 🌐 Configuración y simulación de redes locales (Cisco Packet Tracer).
-* 💻 Scripting y automatización (**Bash** y **PowerShell**).
-* 🗄️ Bases de datos y fundamentos web.
-* 🔀 Control de versiones con **Git** y **GitHub**.
+🛡️ Fundamentos de ciberseguridad y seguridad en redes.
+🐧 Administración de sistemas operativos (**Linux** y **Windows Server**).
+🌐 Configuración y simulación de redes locales (Cisco Packet Tracer).
+💻 Scripting y automatización (**Bash** y **PowerShell**).
+🗄️ Bases de datos y fundamentos web.
+🔀 Control de versiones con **Git** y **GitHub**.
 
 ---
 
@@ -58,8 +58,7 @@ Aquí iré publicando los scripts, laboratorios y apuntes que desarrolle durante
 #### 🤝 Conectemos
 Si compartes intereses relacionados con la informática, las redes o la ciberseguridad, ¡estaré encantado de conectar y aprender juntos!
 * **GitHub:** [@jvelazquezc08-ux](https://github.com/jvelazquezc08-ux)
-* **Email:** [Tu correo electrónico]
-* **LinkedIn:** [Tu perfil de LinkedIn]
+
 
 ---
 
